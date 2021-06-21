@@ -1,0 +1,12 @@
+-   [ ]  1. Render themed and styled 2D, single-view canvas with player sprite
+-   [ ]  2. Player movement on canvas 
+    -   [ ]  Movement anywhere on board, determined by mouse click
+         -   [ ]  Bonus: 
+-   [ ]  3. Render responsive inventory
+    -   [ ]  Inventory addition/order determined by player action
+    -   [ ]  Inventory addition by player mouse click, player must be in proximity
+    -   [ ]  Inventory content and order determines player win/lose
+         -   [ ]  Bonus: 
+-   [ ]  4. Timed clock
+-   [ ]  Bonus: Harder puzzles to solve each level
+-   [ ]  Bonus: Text pop up hints/extra obstacles

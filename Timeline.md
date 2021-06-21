@@ -1,0 +1,4 @@
+- Day 1: Render canvas and player
+- Day 2: Player movement, player action, add sprites
+- Day 3: Render inventory, respond to player action, determine win
+- Day 4: Time clock, player win/lose

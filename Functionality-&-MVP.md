@@ -6,7 +6,7 @@ In _**Escape Hatch**_, users will be able to see and do the following:
          -   [ ]  Bonus: 
 -   [ ]  3. Responsive inventory
     -   [ ]  Inventory addition/order determined by player action
-    -   [ ]  Inventory addition by player mouse click, player must be in proximity
+    -   [ ]  Inventory addition by key press, player must be in proximity
     -   [ ]  Inventory content and order determines player win/lose
          -   [ ]  Bonus: 
 -   [ ]  4. Timed clock

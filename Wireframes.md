@@ -1,3 +1,3 @@
 The UI will consist of a single-view screen, which will change per level.  It will have a 2D rendering of a sunken ship, with a variety of "static" and interactive sprites the player can click on. There will be a visible clock displaying the remaining time the player has left. Also, the player's current inventory will be displayed at the bottom.
 
-![escape hatch wireframe](https://github.com/jackiemarsh/EscapeHatch/tree/main/dist/assets/images/EscapeHatchWireFrame.pdf)
+![escape hatch wireframe](https://github.com/jackiemarsh/EscapeHatch/blob/main/dist/assets/images/EscapeHatchWireFrame.pdf)
